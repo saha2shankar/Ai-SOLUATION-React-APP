@@ -13,7 +13,7 @@ export interface ContactSubmission {
   jobTitle: string;
   projectDescription: string;
   fullName: string;
-  company?: string;
+  companyName?: string;
   status?: string;
   submissionDate: string; // <-- add this
 }

@@ -82,6 +82,7 @@ export function Contact() {
         jobTitle: formData.jobTitle,
         projectDescription: formData.jobDescription,
         fullName: formData.name,
+        companyName: formData.company,
       };
 
       // Send request using our service

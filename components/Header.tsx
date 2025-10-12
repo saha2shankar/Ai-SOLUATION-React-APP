@@ -30,7 +30,11 @@ export function Header() {
               NavigationService.navigate(ROUTES.HOME);
             }}
           >
-            <img src="../common/assets/logo.png" alt="logo" className="h-10" />
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/032/505/082/non_2x/artificial-intelligence-icon-design-free-png.png"
+              alt="logo"
+              className="h-10"
+            />
             <span className="text-2xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
               AI-Solutions
             </span>

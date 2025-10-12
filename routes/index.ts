@@ -14,6 +14,7 @@ export enum ROUTES {
   ADMIN_SERVICES = "ADMIN_SERVICES",
   ADMIN_TESTIMONIALS = "ADMIN_TESTIMONIALS",
   ADMIN_GALLERY = "ADMIN_GALLERY",
+  NOT_FOUND = "NOT_FOUND",
 }
 
 // Map routes to URL paths
@@ -33,6 +34,7 @@ export const ROUTE_PATHS: Record<ROUTES, string> = {
   [ROUTES.ADMIN_SERVICES]: "/dashboard/services",
   [ROUTES.ADMIN_TESTIMONIALS]: "/dashboard/testimonials",
   [ROUTES.ADMIN_GALLERY]: "/dashboard/gallery",
+  [ROUTES.NOT_FOUND]: "/404",
 };
 
 // Map URL paths to routes
@@ -61,7 +63,7 @@ class NavigationServiceClass {
 
   private initFromUrl(): void {
     const path = window.location.pathname;
-    const route = PATH_TO_ROUTE[path] || ROUTES.HOME;
+    const route = PATH_TO_ROUTE[path] || ROUTES.NOT_FOUND;
     this.currentRoute = route;
     this.notifyListeners();
   }

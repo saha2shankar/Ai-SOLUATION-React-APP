@@ -109,8 +109,8 @@ const AdminContactList: React.FC = () => {
           contact.fullName.toLowerCase().includes(searchTerm) ||
           contact.email.toLowerCase().includes(searchTerm) ||
           contact.country.toLowerCase().includes(searchTerm) ||
-          (contact.company &&
-            contact.company.toLowerCase().includes(searchTerm))
+          (contact.companyName &&
+            contact.companyName.toLowerCase().includes(searchTerm))
       );
     }
 
@@ -512,7 +512,7 @@ const AdminContactList: React.FC = () => {
                     <td className="px-6 py-4">
                       <div className="text-sm text-gray-900 flex items-center gap-1">
                         <Building className="h-4 w-4 text-gray-400" />
-                        {contact.company || "Not specified"}
+                        {contact.companyName || "Not specified"}
                       </div>
                       <div className="text-sm text-gray-500 flex items-center gap-1 mt-1">
                         <Briefcase className="h-4 w-4 text-gray-400" />
@@ -653,7 +653,7 @@ const AdminContactList: React.FC = () => {
                     Company & Role
                   </h4>
                   <p className="text-base text-gray-900">
-                    {selectedContact.company || "Not specified"}
+                    {selectedContact.companyName || "Not specified"}
                   </p>
                   <p className="text-sm text-gray-600 mt-1">
                     {selectedContact.jobTitle || "Not specified"}

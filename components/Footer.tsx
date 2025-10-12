@@ -20,7 +20,7 @@ export function Footer() {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <img
-                src="../common/assets/logo.png"
+                src="https://static.vecteezy.com/system/resources/previews/032/505/082/non_2x/artificial-intelligence-icon-design-free-png.png"
                 alt="logo"
                 className="h-14"
               />

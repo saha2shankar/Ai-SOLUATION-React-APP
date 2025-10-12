@@ -1,4 +1,3 @@
-import React from "react";
 import { Toaster } from "./common/components/ui/sonner";
 import { MainLayout } from "./common/layouts";
 import HomePage from "./pages/Home";
@@ -10,9 +9,10 @@ import TestimonialsPage from "./pages/Testimonials";
 import GalleryPage from "./pages/Gallery";
 import LoginPage from "./pages/LoginPage";
 import DashboardPage from "./pages/Dashboard";
-import { NavigationService, ROUTES } from "./routes";
+import { ROUTES } from "./routes";
 import { AuthProvider } from "./contexts/AuthContext";
 import { Router } from "./components/Router";
+import NotFound from "./pages/Error";
 
 export default function App() {
   const renderContent = (currentRoute: ROUTES) => {
@@ -36,7 +36,7 @@ export default function App() {
       case ROUTES.DASHBOARD:
         return <DashboardPage />;
       default:
-        return <HomePage />;
+        return <NotFound />;
     }
   };
 

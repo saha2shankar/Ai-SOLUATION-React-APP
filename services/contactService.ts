@@ -8,6 +8,7 @@ export interface ContactFormData {
   jobTitle: string;
   projectDescription: string;
   fullName: string;
+  companyName: string;
 }
 
 // Response interface
