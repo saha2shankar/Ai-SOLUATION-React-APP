@@ -96,7 +96,11 @@ export default function LoginPage() {
             className="flex items-center space-x-2 cursor-pointer group mt-10"
             onClick={() => NavigationService.navigate(ROUTES.HOME)}
           >
-            <img src="../common/assets/logo.png" alt="logo" className="h-16" />
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/032/505/082/non_2x/artificial-intelligence-icon-design-free-png.png"
+              alt="logo"
+              className="h-16"
+            />
             <span className="text-2xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
               AI-Solutions
             </span>
